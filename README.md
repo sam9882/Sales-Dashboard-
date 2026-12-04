@@ -38,3 +38,6 @@ The main objective of this project is to transform raw e-commerce sales data int
 This project demonstrates my interest in data analytics, data visualization, business intelligence, and extracting actionable insights from data.
 
 Created as part of my Data Analyst learning journey.
+
+
+![image alt](https://github.com/sam9882/Sales-Dashboard-/blob/ab5d340be66df53d0c180d3ebfa5a62b96005960/Screenshot%202026-12-04%20234425.png) 
